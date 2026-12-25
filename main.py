@@ -10,7 +10,8 @@ a billing notice. The account is empty, the service is running on
 cold air and grudges, and the renewal button is the coffee machine
 down the hall. The joke lands because everyone at 3 PM knows the
 personality part is not really a joke. Refill the mug, restore the
-human, resume the afternoon.
+human, resume the afternoon. No late fee, just a colder mug and
+a meeting that should have been an email.
 """
 
 import os
